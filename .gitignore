@@ -1,8 +1,18 @@
+# Environment secrets
+.env
+
+# Python
+.venv/
+.venv-ragas/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
 
 # Playwright
-node_modules/
-/test-results/
-/playwright-report/
-/blob-report/
-/playwright/.cache/
-/playwright/.auth/
+playwright-report/
+test-results/
+
+# IDE
+.vscode/
